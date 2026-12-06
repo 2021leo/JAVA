@@ -33,11 +33,12 @@ from app.shared.utils.task_utils import (
     update_task_status, add_done_task, add_running_task,
 )
 
-
+int =a;
 app = FastAPI(
     title=settings.import_app_name,
     description="企业化 RAG 导入服务，负责文件上传、导入执行与状态查询。",
-    version="0.2.0",
+    version="0.2.0"
+    #test='1'
 )
 app.add_middleware(
     CORSMiddleware,
