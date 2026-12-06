@@ -10,6 +10,8 @@ from pathlib import Path
 from typing import List, Dict, Any
 from fastapi.responses import FileResponse
 # 兼容直接以 `python import_server.py` 方式启动，提前把项目根目录加入模块搜索路径。
+
+int a =1;
 if __package__ in (None, ""):
     bootstrap_root = Path(__file__).resolve().parents[3]
     if str(bootstrap_root) not in sys.path:
