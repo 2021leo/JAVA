@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ClaudeCodeTabState">
+    <option name="tabSessions">
+      <map>
+        <entry key="0">
+          <value>
+            <TabSessionState>
+              <option name="projectPath" value="F:\E\Study\ai_0119_rag" />
+              <option name="provider" value="claude" />
+              <option name="sessionId" value="b5177726-14b0-44c8-881c-4f87594ae692" />
+              <option name="cwd" value="F:\E\Study\ai_0119_rag" />
+              <option name="model" value="claude-sonnet-5[1m]" />
+              <option name="permissionMode" value="bypassPermissions" />
+              <option name="claudeSupplierId" value="dcb6793c-76a0-4e1b-b112-a581c99b96fa" />
+              <option name="codexSupplierId" value="__session_supplier_unavailable__" />
+              <option name="ompApprovalMode" value="" />
+              <option name="reviewTargetId" value="641c764d-4105-483e-ae37-b7c5a4b78099" />
+            </TabSessionState>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
