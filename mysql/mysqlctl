@@ -1,0 +1,30 @@
+#!/bin/bash
+# MySQL 8.0 自定义目录启停脚本
+BASE=/opt/mysql
+CNF=$BASE/my.cnf
+PID=$BASE/mysqld.pid
+
+case "$1" in
+  start)
+    if [ -S "$BASE/mysql.sock" ] && kill -0 "$(cat $PID 2>/dev/null)" 2>/dev/null; then
+      echo "mysqld already running (pid $(cat $PID))"; exit 0
+    fi
+    "$BASE/bin/mysqld" --defaults-file="$CNF" --user=mysql --daemonize && echo "mysqld started"
+    ;;
+  stop)
+    if [ -f "$PID" ]; then
+      kill "$(cat $PID)" && echo "mysqld stopping..."
+    else
+      echo "pid file not found"; exit 1
+    fi
+    ;;
+  restart) "$0" stop; sleep 5; "$0" start ;;
+  status)
+    if kill -0 "$(cat $PID 2>/dev/null)" 2>/dev/null; then
+      echo "mysqld running (pid $(cat $PID), socket $BASE/mysql.sock)"
+    else
+      echo "mysqld is not running"; exit 1
+    fi
+    ;;
+  *) echo "Usage: $0 {start|stop|restart|status}"; exit 1 ;;
+esac
